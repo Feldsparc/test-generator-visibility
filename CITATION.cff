@@ -1,0 +1,28 @@
+{
+  "authors": [
+    {
+      "affiliation": "Independent Researcher",
+      "family-names": "Tata",
+      "given-names": "Terry",
+      "orcid": "https://orcid.org/0009-0009-8547-7572"
+    }
+  ],
+  "cff-version": "1.2.0",
+  "message": "Please cite the study and record the replication version used.",
+  "preferred-citation": {
+    "authors": [
+      {
+        "affiliation": "Independent Researcher",
+        "family-names": "Tata",
+        "given-names": "Terry",
+        "orcid": "https://orcid.org/0009-0009-8547-7572"
+      }
+    ],
+    "title": "When Should a Test Generator See the Code? Expected Outputs and Failure Reports in Two Language Models",
+    "type": "unpublished"
+  },
+  "repository-code": "https://github.com/Feldsparc/test-generator-visibility",
+  "title": "When Should a Test Generator See the Code? Expected Outputs and Failure Reports in Two Language Models (replication materials)",
+  "type": "software",
+  "version": "1.0.0"
+}

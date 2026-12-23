@@ -1,0 +1,50 @@
+{
+  "archive": "replication/test-generator-visibility.zip",
+  "commands": [
+    [
+      "replay_v2.py"
+    ]
+  ],
+  "directory": ".",
+  "files": {
+    "CITATION.cff": {
+      "bytes": 952,
+      "sha256": "d25e4321340ce7639e4b398639d4f56482ad11e0f9c3c57839abb4769232ac33"
+    },
+    "LICENSE": {
+      "bytes": 1067,
+      "sha256": "cfe0f63544fe53b2fa4bb9ce5b3d8c07d05bb4105541507002ed3507dda99385"
+    },
+    "NOTICE.md": {
+      "bytes": 4790,
+      "sha256": "ee711d54d91aafa409aa2a50da55242138356f7b0e6abf9d35a6395ab901f501"
+    },
+    "README.md": {
+      "bytes": 7867,
+      "sha256": "1056aeb7feb57a0711f5933cffd5259b338c7250855fee06b4b49957d69e311a"
+    },
+    "RELEASE.md": {
+      "bytes": 803,
+      "sha256": "588b572997ee215ffbc159ce31dc51d11c0c3d79438a2245799042013b22ba40"
+    },
+    "checks.py": {
+      "bytes": 7180,
+      "sha256": "d5b8e9958d0271b6724c39709e6b1a68333e9c7379dfd52ea2231f72b3d8fee8"
+    },
+    "replication/test-generator-visibility.zip": {
+      "bytes": 20116517,
+      "sha256": "09f4a29bf7e522b11e1d660c999ebe90733bc6761d7ef1d50c638d3e8e2d1ad1"
+    },
+    "reproduce.py": {
+      "bytes": 2060,
+      "sha256": "43f1f1e6058d398b359f009ebd180e4a4ad63fbbecc95e4c6e3caca11af4f8c4"
+    },
+    "supplement/supplement.pdf": {
+      "bytes": 102696,
+      "sha256": "ef571914c9a7ffe5d0b9ff74589aac99d58d87e11ffb4dfa177626710baf550d"
+    }
+  },
+  "paper": "test-generator-visibility",
+  "title": "When Should a Test Generator See the Code? Expected Outputs and Failure Reports in Two Language Models",
+  "version": "v1.0.0"
+}
